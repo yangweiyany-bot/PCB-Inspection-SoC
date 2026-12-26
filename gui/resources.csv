@@ -1,0 +1,10 @@
+metric,unit,008B,008C,delta,source
+LE,count,9857,9927,70,fit.summary
+LE_free,count,463,393,-70,fit.summary
+M9K,count,44,44,0,fit.rpt
+memory,bits,319988,319988,0,fit.summary
+registers,count,5281,5214,-67,fit.summary
+setup_min_clk0,ns,3.052,3.055,0.003,sta.summary
+hold_min_clk0,ns,0.136,0.150,0.014,sta.summary
+slow85_clk0_fmax,MHz,61.80,64.71,2.91,sta.rpt
+static_stack,bytes,4120,4120,0,ELF/HEX verification

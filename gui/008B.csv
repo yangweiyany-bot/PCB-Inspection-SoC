@@ -1,0 +1,8 @@
+metric,unit,008A_board,008B_mean
+hw_total_ms,ms,152.42032,152.5123
+throughput,Mpair/s,2.687305735,2.685685029
+s5_use,%,5.374611469,5.371370059
+local_total,ms,21597.0,9878.0
+pair_write_path_ms,ms,9102.34804,439.008
+pair_crc_ms,ms,3483.712,2139.2
+pair_rescan_ms,ms,3872.84182,2165.06992

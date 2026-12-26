@@ -1,0 +1,5 @@
+sample,mode,raw,selected,raw_match,box_match,sdram_crc,overflow,uart_errors,retries,ack,locked,fw_ms,total_s,gt_count,gt_in_aggregate,TP_IoU_010,TP_IoU_025,TP_IoU_050
+00041000,full,16,10,PASS,PASS,PASS,False,0,0,True,False,40,148.83553,10,True,10,2,0
+50600012,full,44,14,PASS,PASS,PASS,False,0,0,True,False,43,148.985248,5,True,4,1,0
+50600012,reuse,44,14,PASS,PASS,PASS,False,0,0,True,False,43,77.898931,5,False,4,1,0
+20085030,full,14,8,PASS,PASS,PASS,False,0,0,True,False,40,149.51853,8,True,7,2,0

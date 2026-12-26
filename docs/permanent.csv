@@ -1,0 +1,8 @@
+metric,value,unit
+hw_total,1987058,cycles
+hw_total_ms,39.74116,ms
+peak_inflight,4,reads
+throughput,10.306694621,Mpair/s
+s5_use,20.613389242,%
+firmware_task,40,ms
+local_total,9765,ms

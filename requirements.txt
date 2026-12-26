@@ -1,0 +1,5 @@
+PySide6_Essentials==6.12.1
+shiboken6==6.12.1
+numpy==2.5.3
+pyserial==3.5
+Pillow==12.3.0

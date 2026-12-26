@@ -1,0 +1,9 @@
+metric,unit,008B_mean,008C_mean
+hw_total_ms,ms,152.5123,39.73191
+throughput,Mpair/s,2.685685029,10.309094179
+s5_use,%,5.371370059,20.618188356
+local_total,ms,9878.0,9765.0
+peak_inflight,reads,1,4.0
+pair_write_path_ms,ms,439.008,439.008
+pair_crc_ms,ms,2139.2,2139.2
+pair_rescan_ms,ms,2165.06992,2165.07121
